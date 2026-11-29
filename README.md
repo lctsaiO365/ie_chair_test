@@ -61,3 +61,7 @@ https://lctsaio365.github.io/Class_A/qrcode.html
  ==============================================================
 
  https://lctsaio365.github.io/ProductionSimulator/production_simulator/index.html
+
+
+const SUPABASE_URL = "https://fqbsrcbxtmagczykoesv.supabase.co";
+const SUPABASE_KEY = "sb_publishable_mn0CAB_nkrDycq6DS3Q2_g_-80SlWHB";
