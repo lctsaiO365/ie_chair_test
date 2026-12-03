@@ -52,10 +52,9 @@ https://lctsaio365.github.io/Class_A/qrcode.html
 乙
 
  https://lctsaio365.github.io/Class_B/工蓋螢幕.html
-
  https://lctsaio365.github.io/Class_B/timer.html
-
  https://lctsaio365.github.io/Class_B/qrcode.html
+ https://lctsaio365.github.io/Class_B/多管道API與網路圖_Dashboard系統.html
 
 
  ==============================================================
